@@ -26,8 +26,8 @@
 // ===========================
 // Enter your WiFi credentials
 // ===========================
-const char* ssid = "YOUR_WIFI_NAME";
-const char* password = "YOUR_WIFI_PASSWORD";
+const char* ssid = "Yura24GHz";
+const char* password = "3105201224G";
 
 void startCameraServer();
 
