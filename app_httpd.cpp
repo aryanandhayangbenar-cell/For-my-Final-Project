@@ -1,3 +1,16 @@
+// Copyright 2015-2016 Espressif Systems (Shanghai) PTE LTD
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
 #include "esp_http_server.h"
 #include "esp_timer.h"
 #include "esp_camera.h"
@@ -49,7 +62,7 @@ static void google_sheets_task(void *pvParameters) {
 static bool face_locked[10] = {false};
 
 static void queue_face_log(const char* name, int id, float similarity) {
-    if (similarity <= 0.70f) {
+    if (similarity <= 0.72f) {
         return;
     }
 
@@ -94,16 +107,16 @@ static void queue_face_log(const char* name, int id, float similarity) {
 #if CONFIG_ESP_FACE_RECOGNITION_ENABLED
 // Map IDs to names. The array index matches the Face ID number.
 const char* face_names[] = {
-    "X",     // ID 0
-    "Nandha",     // ID 1
-    "X",     // ID 2
-    "X",     // ID 3
-    "X",     // ID 4
-    "X",     // ID 5
-    "X",     // ID 6
-    "X",     // ID 7
-    "X",     // ID 8
-    "X",     // ID 9
+    " ",     // ID 0
+    "p1",     // ID 1
+    "p2",     // ID 2
+    "p3",     // ID 3
+    "p4",     // ID 4
+    "p5",     // ID 5
+    "p6",     // ID 6
+    "p7",     // ID 7
+    "p8",     // ID 8
+    "p9",     // ID 9
 };
 
 #include <vector>
